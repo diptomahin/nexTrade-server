@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node init && node index.js",
-    "dev": "node init && node --watch index.js",
+    "start": "node initiate && node index.js",
+    "dev": "node initiate && node --watch index.js",
     "preinstall": "node dist/setup.js"
   },
   "author": "",
